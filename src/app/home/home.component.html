@@ -1,0 +1,52 @@
+<div class="home-page">
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Build Your Future with Cutting-Edge Skills</h1>
+      <p>Explore my expertise in Angular, Node.js, and modern web development.</p>
+      <button mat-raised-button color="primary" routerLink="/skills">Explore Skills</button>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <h2>Why Choose Me</h2>
+    <div class="features-grid">
+      <mat-card *ngFor="let f of features" class="feature-card">
+       <mat-icon class="feature-icon" aria-hidden="false" [attr.aria-label]="f.title + ' icon'">{{f.icon}}</mat-icon>
+
+        <h3>{{ f.title }}</h3>
+        <p>{{ f.description }}</p>
+      </mat-card>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="stats-grid">
+      <div *ngFor="let stat of stats" class="stat-card">
+        <h3>{{ stat.value }}</h3>
+        <p>{{ stat.label }}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <h2>What People Say</h2>
+    <div class="testimonial-cards">
+      <mat-card *ngFor="let t of testimonials" class="testimonial-card">
+        <p class="quote">“{{ t.quote }}”</p>
+        <p class="author">— {{ t.author }}</p>
+      </mat-card>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+</div>
+

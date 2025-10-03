@@ -1,0 +1,188 @@
+@import '~@angular/material/theming';
+
+.home-page {
+  font-family: 'Roboto', sans-serif;
+  color: #222;
+  background-color: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  // Hero Section
+  .hero {
+    background: linear-gradient(135deg, #0052d4 0%, #4364f7 100%);
+    color: white;
+    text-align: center;
+    padding: 6rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .hero-content {
+      max-width: 600px;
+
+      h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        font-weight: 700;
+      }
+
+      p {
+        font-size: 1.25rem;
+        margin-bottom: 2rem;
+      }
+
+      button {
+        font-size: 1rem;
+        padding: 0.75rem 2rem;
+      }
+    }
+  }
+
+  // Features Section
+  .features {
+    padding: 4rem 1rem;
+    text-align: center;
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .features-grid {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      max-width: 900px;
+      margin: 0 auto;
+
+      .feature-card {
+        flex: 1 1 250px;
+        padding: 1.5rem;
+        text-align: center;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        border-radius: 10px;
+        transition: transform 0.3s ease;
+
+        &:hover {
+          transform: translateY(-8px);
+          box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .feature-icon {
+          font-size: 48px;
+          color: #4364f7;
+          margin-bottom: 1rem;
+        }
+
+        h3 {
+          font-size: 1.5rem;
+          margin-bottom: 0.5rem;
+          font-weight: 600;
+        }
+
+        p {
+          font-size: 1rem;
+          color: #555;
+        }
+      }
+    }
+  }
+
+  // Stats Section
+  .stats {
+    background: #fff;
+    padding: 3rem 1rem;
+
+    .stats-grid {
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+
+      .stat-card {
+        flex: 1 1 150px;
+        text-align: center;
+        padding: 1rem;
+
+        h3 {
+          font-size: 2.5rem;
+          color: #0052d4;
+          margin-bottom: 0.25rem;
+          font-weight: 700;
+        }
+
+        p {
+          font-size: 1.1rem;
+          color: #444;
+        }
+      }
+    }
+  }
+
+  // Testimonials Section
+  .testimonials {
+    padding: 4rem 1rem;
+    background: #f0f4ff;
+    text-align: center;
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .testimonial-cards {
+      max-width: 800px;
+      margin: 0 auto;
+      display: flex;
+      gap: 1.5rem;
+      overflow-x: auto;
+      padding-bottom: 1rem;
+
+      .testimonial-card {
+        flex: 0 0 300px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        border-radius: 12px;
+        background: white;
+        padding: 2rem;
+
+        .quote {
+          font-style: italic;
+          font-size: 1.1rem;
+          margin-bottom: 1rem;
+          color: #222;
+        }
+
+        .author {
+          font-weight: 600;
+          color: #4364f7;
+        }
+      }
+    }
+  }
+
+  // Footer
+  .footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #1a1a1a;
+    color: #ccc;
+    margin-top: auto;
+  }
+}
+
+/* Scrollbar styling for testimonial cards */
+.testimonial-cards::-webkit-scrollbar {
+  height: 6px;
+}
+
+.testimonial-cards::-webkit-scrollbar-thumb {
+  background: #4364f7;
+  border-radius: 3px;
+}
+
+.testimonial-cards::-webkit-scrollbar-track {
+  background: transparent;
+}

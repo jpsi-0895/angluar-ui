@@ -1,0 +1,33 @@
+<div class="skills-container">
+  <mat-toolbar color="primary">
+    <span>🧠 My Skills</span>
+  </mat-toolbar>
+
+  <div class="skills-filters">
+    <mat-form-field appearance="outline">
+      <mat-label>Filter by category</mat-label>
+      <mat-select [(ngModel)]="selectedCategory">
+        <mat-option value="">All</mat-option>
+        <mat-option *ngFor="let c of categories" [value]="c">{{ c }}</mat-option>
+      </mat-select>
+    </mat-form-field>
+
+    <mat-form-field appearance="outline">
+      <mat-label>Search skills</mat-label>
+      <input matInput [(ngModel)]="searchTerm" placeholder="e.g. Angular">
+    </mat-form-field>
+  </div>
+
+  <div class="skills-grid">
+    <mat-card *ngFor="let skill of filteredSkills()" class="skill-card">
+      <mat-card-header>
+        <mat-card-title>{{ skill.name }}</mat-card-title>
+        <mat-card-subtitle>{{ skill.category }}</mat-card-subtitle>
+      </mat-card-header>
+      <mat-card-content>
+        <mat-progress-bar mode="determinate" [value]="skill.proficiency"></mat-progress-bar>
+        <p>{{ skill.proficiency }}%</p>
+      </mat-card-content>
+    </mat-card>
+  </div>
+</div>

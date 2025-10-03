@@ -1,0 +1,47 @@
+.mat-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  .menu-button {
+    display: none;
+  }
+
+  .logo {
+    font-weight: 700;
+    font-size: 1.5rem;
+  }
+
+  .nav-links {
+    a {
+      margin-left: 1rem;
+
+      &.active-link {
+        font-weight: 700;
+        border-bottom: 2px solid white;
+      }
+    }
+  }
+}
+
+.sidenav-container {
+  height: calc(100vh - 64px); // adjust if toolbar height differs
+}
+
+mat-sidenav {
+  width: 250px;
+}
+
+@media (max-width: 768px) {
+  .mat-toolbar {
+    .nav-links {
+      display: none;
+    }
+    .menu-button {
+      display: inline-flex;
+    }
+  }
+}
